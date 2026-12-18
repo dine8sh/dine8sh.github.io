@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>haijiao海角社社区_海角社区官网入口与交流聚合_海角社区注册指南与热门板块</title>
+<meta name="description" content="haijiao海角社社区官方站点，汇集海角社区注册指南、热门板块导航、用户交流规范与最新动态，助你快速了解并加入海角社社区。">
+<meta name="keywords" content="haijiao海角社社区,海角社区官网,海角社区注册,海角社交流,海角社区板块">
+<link rel="canonical" href="https://www.haijiaoshe.example/">
+<meta property="og:title" content="haijiao海角社社区_海角社区官网入口与交流聚合">
+<meta property="og:description" content="haijiao海角社社区官方站点，汇集注册指南、板块导航、用户规范与最新动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0E7C86;
+  --brand-dark:#0A5A62;
+  --brand-light:#E6F4F5;
+  --accent:#F2704B;
+  --ink:#1A2B31;
+  --ink-2:#41555D;
+  --line:#D8E4E6;
+  --bg:#F6FAFA;
+  --card:#FFFFFF;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,124,134,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark);}
+.logo:hover{text-decoration:none;color:var(--brand-dark);}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#23A7B0 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:.95rem;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--ink);cursor:pointer;font-size:1rem;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;align-items:center;}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+nav.main-nav a.active{background:var(--brand);color:#fff;}
+.nav-cta{
+  background:var(--accent)!important;color:#fff!important;padding:.5rem 1rem!important;border-radius:999px!important;
+  box-shadow:0 4px 14px rgba(242,112,75,.35);
+}
+.nav-cta:hover{filter:brightness(1.06);text-decoration:none;}
+
+@media (max-width:900px){
+  .nav-toggle{display:block;}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw;}
+  nav.main-nav a{padding:.75rem .8rem;}
+}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0E7C86 0%,#0A5A62 55%,#08454B 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  height:70%;background:radial-gradient(circle at 50% 50%,rgba(242,112,75,.45),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:-.01em;}
+.hero h1 em{font-style:normal;color:#FFD9CB;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.14rem);color:#D6EDEF;max-width:56ch;margin:0 0 1.6rem;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.04em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.75rem 1.5rem;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(242,112,75,.4);}
+.btn-primary:hover{color:#fff;background:#e85f38;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:.4rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#FFD9CB;line-height:1.2;}
+.hero-stats span{font-size:.84rem;color:#C3E2E5;}
+.hero-art{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:.9rem;box-shadow:0 18px 44px rgba(0,0,0,.22);
+  transform:rotate(.6deg);
+}
+.hero-art img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;}
+.hero-art figcaption{font-size:.8rem;color:#C3E2E5;padding-top:.6rem;text-align:center;}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{transform:none;order:-1;}
+  .hero-art img{aspect-ratio:16/10;}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:74ch;margin-bottom:2.2rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.35;margin:.2rem 0 .8rem;letter-spacing:-.01em;}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem;line-height:1.5;}
+.section-head p{color:var(--ink-2);margin:0;}
+.alt-bg{background:#EDF5F6;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(14,124,134,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#BFDDE0;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.85rem;font-weight:800;
+}
+.card p{margin:.2rem 0 0;color:var(--ink-2);font-size:.95rem;}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.82rem;color:#7B939A;}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+/* 板块筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem 1rem;}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;padding:.4rem 0;width:min(220px,40vw);font-family:inherit;color:var(--ink);}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .9rem;font-weight:700;cursor:pointer;font-family:inherit;font-size:.85rem;}
+.search-box button:hover{background:var(--brand-dark);}
+.empty-note{color:var(--ink-2);font-size:.92rem;grid-column:1/-1;padding:.6rem 0;}
+
+/* 文章列表 */
+.article-list{display:grid;gap:1.1rem;}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;display:grid;grid-template-columns:88px 1fr;gap:1.1rem;align-items:start;
+  transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.article .thumb{border-radius:10px;overflow:hidden;aspect-ratio:1;background:var(--brand-light);}
+.article .thumb img{width:100%;height:100%;object-fit:cover;}
+.article h3{margin-top:0;}
+.article p{margin:.2rem 0 .7rem;color:var(--ink-2);font-size:.94rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;}
+.tag{background:var(--brand-light);color:var(--brand-dark);font-size:.76rem;font-weight:700;padding:.16rem .6rem;border-radius:6px;}
+.article-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;
+  padding:.3rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.32rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+@media (max-width:600px){
+  .article{grid-template-columns:1fr;}
+  .article .thumb{aspect-ratio:16/9;}
+}
+
+/* 数据条 */
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat-strip .s{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1rem;}
+.stat-strip strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand-dark);line-height:1.2;}
+.stat-strip span{font-size:.85rem;color:var(--ink-2);}
+@media (max-width:720px){.stat-strip{grid-template-columns:repeat(2,1fr);}}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#BFDDE0);}
+.timeline li{position:relative;margin-bottom:1.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--brand);}
+.timeline p{margin:.15rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+/* 步骤 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.4rem 1.5rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.8rem;font-weight:800;color:var(--brand-light);
+  position:absolute;right:1rem;top:.7rem;line-height:1;
+  -webkit-text-stroke:1px #BFDDE0;
+}
+.step h3{margin-top:.3rem;}
+.step p{color:var(--ink-2);font-size:.94rem;margin:.2rem 0 0;}
+@media (max-width:860px){.steps{grid-template-columns:1fr;}}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{flex:0 0 auto;width:24px;height:24px;border-radius:7px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .2s;font-size:.9rem;}
+.faq-q[aria-expanded="true"]{background:var(--brand-light);color:var(--brand-dark);}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;display:none;}
+.faq-a.open{display:block;}
+
+/* 评论区 */
+.comments{display:grid;gap:1rem;}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;}
+.comment-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.4rem;}
+.avatar{width:36px;height:36px;border-radius:50%;flex:0 0 36px;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--brand);font-size:.9rem;}
+.comment-head strong{font-size:.94rem;}
+.comment-head time{font-size:.78rem;color:#7B939A;}
+.comment .reply{margin-top:.6rem;background:#F2F8F9;border-left:3px solid var(--brand);border-radius:0 8px 8px 0;padding:.6rem .9rem;font-size:.9rem;color:var(--ink-2);}
+.load-more{justify-self:start;}
+@media (max-width:600px){.comments{display:grid;}}
+
+/* 加入 */
+.join-panel{
+  background:linear-gradient(135deg,#0E7C86,#08454B);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(8,69,75,.28);
+}
+.join-panel h2{margin-top:0;}
+.join-panel p{color:#D2EAEC;margin:0 0 1.2rem;}
+.join-form{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:1.2rem;}
+.join-form label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.35rem;color:#E4F4F5;}
+.join-form input{width:100%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.95);color:var(--ink);border-radius:10px;padding:.7rem .9rem;font-size:.95rem;font-family:inherit;margin-bottom:.9rem;}
+.join-form input:focus{outline:3px solid var(--accent);outline-offset:1px;}
+.join-form .btn{width:100%;justify-content:center;}
+.form-msg{font-size:.85rem;margin-top:.7rem;color:#FFD9CB;min-height:1.2em;}
+@media (max-width:860px){.join-panel{grid-template-columns:1fr;}}
+
+/* 页脚 */
+footer.site{background:#0A3A40;color:#C6DDDF;padding:3rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.45rem;}
+footer.site a{color:#C6DDDF;font-size:.9rem;}
+footer.site a:hover{color:#FFD9CB;}
+footer.site p{font-size:.9rem;color:#9DBEC1;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.84rem;color:#8FB3B7;}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="haijiao海角社社区 首页">
+      <span class="logo-mark" aria-hidden="true">海角</span>
+      <span>haijiao海角社社区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">社区概览</a></li>
+        <li><a href="#boards">热门板块</a></li>
+        <li><a href="#feed">精选内容</a></li>
+        <li><a href="#guide">加入指南</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="nav-cta">立即加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">🌊 海角社社区 · 官方交流聚合</span>
+        <h1 id="heroTitle">haijiao海角社社区<br>让每一次交流都有<em>回响</em></h1>
+        <p class="lead">haijiao海角社社区是一个注重真实表达与内容沉淀的中文交流社区。这里聚集了生活记录、兴趣讨论、经验分享与城市话题，围绕海角社区官网入口、海角社区注册与板块导航，为成员提供清晰、友善、可持续的交流空间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">免费注册海角社区 ↗</a>
+          <a class="btn btn-ghost" href="#boards">浏览热门板块</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18.6万</strong><span>注册成员</span></div>
+          <div><strong>42</strong><span>主题板块</span></div>
+          <div><strong>270万</strong><span>累计发言</span></div>
+          <div><strong>99.2%</strong><span>内容合规率</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="haijiao海角社社区的海岸主题封面：夕阳下的海浪与沙滩，象征开放与交流的海角氛围" width="900" height="675" loading="eager">
+        <figcaption>海角社社区 · 每日更新的讨论现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 社区概览 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community Overview</span>
+        <h2 id="aboutTitle">什么是 haijiao海角社社区</h2>
+        <p>haijiao海角社社区并非单纯的资讯搬运站，而是由真实用户共同维护的中文讨论社区。平台把“好读、好找、好参与”作为产品目标：每一条内容都有明确的板块归属，每一位成员都能找到愿意认真回应的伙伴。围绕海角社区注册、海角社交流等高频需求，站内提供了完整的引导路径与规范说明。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">◈</span>
+          <h3>清晰的板块结构</h3>
+          <p>海角社社区按照生活、兴趣、经验、城市与互助五大主线划分板块，成员进入后可在三秒内定位到想参与的话题，避免信息混杂带来的阅读压力。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">✦</span>
+          <h3>克制的表达氛围</h3>
+          <p>社区鼓励具体、有细节的分享，反对无意义水帖与情绪化攻击。内容审核与成员自治并行，让海角社交流保持长期可读性。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">◎</span>
+          <h3>可检索的内容沉淀</h3>
+          <p>优质帖会被归入精选与专题，支持按标签、时间与热度检索。海角社区官网入口内的搜索可以为新成员快速提供历史讨论参考。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">▤</span>
+          <h3>跨端一致的阅读体验</h3>
+          <p>无论是手机、平板还是桌面浏览器，页面布局都会自适应调整，图文比例与字号随屏幕变化，长时间浏览不易疲劳。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">◇</span>
+          <h3>透明的社区规则</h3>
+          <p>关于注册、发言、引用、转载与商业信息的边界，海角社区均以公开条款说明，减少成员因误解规则而产生的沟通成本。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">✧</span>
+          <h3>面向长期成员的成长体系</h3>
+          <p>通过贡献值、精选作者与板块协管等机制，持续参与海角社讨论的成员可以获得更自然的身份认同与展示机会。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门板块 -->
+  <section id="boards" class="alt-bg" aria-labelledby="boardsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Boards</span>
+        <h2 id="boardsTitle">海角社社区热门板块导航</h2>
+        <p>以下板块是 haijiao海角社社区日常讨论最活跃的区域。可以通过标签筛选快速查看不同方向的话题，也可在搜索框中输入关键词，实时过滤下方板块列表。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="板块标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+        <button class="chip" data-filter="兴趣" aria-pressed="false">兴趣</button>
+        <button class="chip" data-filter="经验" aria-pressed="false">经验</button>
+        <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+        <button class="chip" data-filter="互助" aria-pressed="false">互助</button>
+        <div class="search-box">
+          <label for="boardSearch" style="position:absolute;left:-9999px">搜索板块</label>
+          <input id="boardSearch" type="search" placeholder="输入板块关键词…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="boardGrid">
+        <article class="card" data-cat="生活" data-keyword="日常记录 生活观察 海角社社区">
+          <span class="ico" aria-hidden="true">🏘</span>
+          <h3>生活现场</h3>
+          <p>记录日常的细微变化：一顿饭、一次通勤、一个被记住的瞬间。生活现场是海角社社区最温柔的入口，适合新成员先看后说，慢慢找到自己的表达节奏。</p>
+          <span class="meta">标签：生活 · 记录 · 日常</span>
+        </article>
+        <article class="card" data-cat="兴趣" data-keyword="阅读 影视 音乐 兴趣讨论">
+          <span class="ico" aria-hidden="true">📚</span>
+          <h3>兴趣研究所</h3>
+          <p>阅读、影视、音乐、手作与摄影的讨论聚集地。这里强调观点与理由并举，海角社交流的乐趣在于看见别人如何理解同一部作品或同一个主题。</p>
+          <span class="meta">标签：兴趣 · 阅读 · 影视</span>
+        </article>
+        <article class="card" data-cat="经验" data-keyword="职场 学习 经验分享 海角社区">
+          <span class="ico" aria-hidden="true">🧭</span>
+          <h3>经验长文区</h3>
+          <p>既有踩坑复盘，也有方法沉淀。经验长文区鼓励完整叙述，从背景到结论逐步展开，让后来者能够真正复用前人的经验，而不是只看到结果。</p>
+          <span class="meta">标签：经验 · 职场 · 复盘</span>
+        </article>
+        <article class="card" data-cat="城市" data-keyword="城市 街区 地方 生活地图">
+          <span class="ico" aria-hidden="true">🗺</span>
+          <h3>城市漫步</h3>
+          <p>围绕街区、小店、路线与季节变化展开的城市观察。海角社区官网入口内的城市板块汇聚了大量本地化细节，是规划周末出行的实用参考。</p>
+          <span class="meta">标签：城市 · 街区 · 探店</span>
+        </article>
+        <article class="card" data-cat="互助" data-keyword="互助 问答 求助 海角社">
+          <span class="ico" aria-hidden="true">🤝</span>
+          <h3>互助问答</h3>
+          <p>遇到具体问题时的求助与回应。互助问答要求提问者补充必要背景，回答者给出可执行建议，让海角社讨论真正解决问题而非止步于同情。</p>
+          <span class="meta">标签：互助 · 问答 · 建议</span>
+        </article>
+        <article class="card" data-cat="兴趣" data-keyword="摄影 记录 影像 海角社区">
+          <span class="ico" aria-hidden="true">📷</span>
+          <h3>影像角落</h3>
+          <p>以一张图唤起一段叙述的摄影板块。成员上传作品时会同时说明拍摄情境，海角社的评论更关注画面背后的故事，而非单纯的技法评判。</p>
+          <span class="meta">标签：摄影 · 影像 · 故事</span>
+        </article>
+        <article class="card" data-cat="生活" data-keyword="饮食 厨房 家常 海角社社区">
+          <span class="ico" aria-hidden="true">🍲</span>
+          <h3>厨房笔记</h3>
+          <p>家常菜谱、食材替换与失败记录共同构成厨房笔记。这里的内容强调可复现，许多帖子会写明火候、份量与替代方案，便于照做。</p>
+          <span class="meta">标签：饮食 · 菜谱 · 厨房</span>
+        </article>
+        <article class="card" data-cat="经验" data-keyword="理财 消费 规划 经验">
+          <span class="ico" aria-hidden="true">📈</span>
+          <h3>理性消费谈</h3>
+          <p>讨论预算、储蓄与消费决策的个人经验。板块不提供投资建议，而是鼓励把决策过程写清楚，让海角社交流停留在经验层面。</p>
+          <span class="meta">标签：消费 · 规划 · 经验</span>
+        </article>
+        <article class="card" data-cat="互助" data-keyword="新人 入门 引导 海角社区注册">
+          <span class="ico" aria-hidden="true">🌱</span>
+          <h3>新人引导区</h3>
+          <p>面向刚完成海角社区注册的成员，提供发帖格式、常见误区与板块选择建议。读完这里的三篇置顶帖，基本就能顺利融入海角社社区。</p>
+          <span class="meta">标签：新人 · 引导 · 规则</span>
+        </article>
+      </div>
+      <p class="empty-note" id="boardEmpty" hidden>没有找到匹配的板块，换一个关键词试试，或点击“全部”查看所有板块。</p>
+    </div>
+  </section>
+
+  <!-- 精选内容 -->
+  <section id="feed" aria-labelledby="feedTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Featured Feed</span>
+        <h2 id="feedTitle">海角社精选内容与成员讨论</h2>
+        <p>以下内容来自 haijiao海角社社区的日常更新，涵盖生活观察、经验分享与城市记录。你可以为喜欢的内容点赞或收藏，也可以在评论区展开讨论。</p>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-id="a1">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=300&q=70" alt="海角社社区成员围坐交流的场景，呼应社区真实讨论氛围" width="300" height="300" loading="lazy">
+          </div>
+          <div>
+            <h3>为什么我们在海角社社区更愿意说真话</h3>
+            <p>一位入驻两年的老成员回顾了自己从“潜水”到主动发帖的变化：当回复不再只是打分，而是带有细节的补充，表达的压力就变成了动力。文章结合海角社区注册初期的心态变化，谈到了社区规则如何保护认真说话的人。</p>
+            <div class="tag-row"><span class="tag">社区观察</span><span class="tag">真实表达</span></div>
+            <div class="article-actions">
+              <button class="act like" data-count="268" aria-pressed="false">👍 点赞 <span class="num">268</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">🔗 复制链接</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="a2">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=300&q=70" alt="书桌上摊开的笔记本与笔，对应海角社社区经验长文的写作与复盘主题" width="300" height="300" loading="lazy">
+          </div>
+          <div>
+            <h3>把一次失败的项目复盘写成可复用的清单</h3>
+            <p>作者分享了在经验长文区发布复盘后收到的高质量建议：与其描述结果，不如交代当时的限制条件。文中给出一个四段式模板——背景、选择、结果、代价，帮助新成员在海角社交流中写出更具体、更值得讨论的内容。</p>
+            <div class="tag-row"><span class="tag">经验复盘</span><span class="tag">写作方法</span></div>
+            <div class="article-actions">
+              <button class="act like" data-count="194" aria-pressed="false">👍 点赞 <span class="num">194</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">🔗 复制链接</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="a3">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=300&q=70" alt="城市街角与晨光，体现海角社社区城市漫步板块的街区记录" width="300" height="300" loading="lazy">
+          </div>
+          <div>
+            <h3>城市漫步：一条被人忽略的两公里小路</h3>
+            <p>从地铁口出发，绕过两条主路，视线突然开阔。作者记录了这条路线上的三家小店、一处旧围墙与清晨的光线变化。帖子发布后，海角社社区城市板块的成员补充了多个岔路选择，最终形成一份被反复收藏的路线合集。</p>
+            <div class="tag-row"><span class="tag">城市漫步</span><span class="tag">路线记录</span></div>
+            <div class="article-actions">
+              <button class="act like" data-count="331" aria-pressed="false">👍 点赞 <span class="num">331</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">🔗 复制链接</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-id="a4">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=300&q=70" alt="摆盘整齐的家常食材，对应海角社社区厨房笔记板块的菜谱分享" width="300" height="300" loading="lazy">
+          </div>
+          <div>
+            <h3>厨房笔记：一份可以替换食材的冬日汤</h3>
+            <p>作者没有写成标准菜谱，而是按“主料—辅料—替代方案—失败排查”组织内容。评论区里，海角社社区成员补充了不同地区的相似做法，讨论逐渐从做菜延伸到记忆与季节，成为厨房笔记板块的经典案例。</p>
+            <div class="tag-row"><span class="tag">厨房笔记</span><span class="tag">家常菜</span></div>
+            <div class="article-actions">
+              <button class="act like" data-count="152" aria-pressed="false">👍 点赞 <span class="num">152</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">🔗 复制链接</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入指南 -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Start Here</span>
+        <h2 id="guideTitle">海角社区注册与上手指南</h2>
+        <p>对于第一次接触 haijiao海角社社区的朋友，按照下面三个步骤完成注册与首次发言，通常十分钟内就能开始正常参与讨论。整个过程无需复杂操作，重点是先了解板块与规则。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>找到官网入口</h3>
+          <p>通过官方渠道进入海角社区官网入口，确认页面标识与备案信息后开始注册流程。建议直接收藏本页，避免误入仿冒站点导致账号风险。</p>
+        </article>
+        <article class="step">
+          <h3>完成海角社区注册</h3>
+          <p>填写常用邮箱或手机号，设置独立密码并完成验证。注册时选择的兴趣标签会影响首页推荐，认真勾选能让海角社讨论更贴合你的关注方向。</p>
+        </article>
+        <article class="step">
+          <h3>阅读规则并首次发言</h3>
+          <p>进入新人引导区，浏览发帖格式与常见误区。首次发言建议选择生活现场或互助问答，这类板块回复友好，有助于快速熟悉海角社社区的交流习惯。</p>
+        </article>
+      </div>
+      <div class="stat-strip" style="margin-top:2rem">
+        <div class="s"><strong>10 分钟</strong><span>平均上手时间</span></div>
+        <div class="s"><strong>42 个</strong><span>可选主题板块</span></div>
+        <div class="s"><strong>7×24</strong><span>内容审核响应</span></div>
+        <div class="s"><strong>3 级</strong><span>社区身份体系</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="newsTitle">海角社社区近期动态</h2>
+        <p>这里有关于板块调整、活动安排与功能优化的一手消息。了解这些变化，可以帮助成员更顺畅地使用海角社区官网入口并参与海角社交流。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <p><strong>新人引导区新增“首次发言清单”</strong>：针对刚完成海角社区注册的成员，整理出发帖前需要确认的五项内容，减少因格式问题导致的等待时间。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-22">2026年11月22日</time>
+          <p><strong>城市漫步板块启动冬季路线征集</strong>：邀请成员记录通勤之外的步行路线，优秀投稿将在首页精选区展示，并同步进入城市专题合集。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-10">2026年11月10日</time>
+          <p><strong>搜索与标签筛选体验优化</strong>：海角社社区对板块检索进行了改进，支持按标签与关键词组合过滤，帮助成员更快找到相关讨论。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-28">2026年10月28日</time>
+          <p><strong>经验长文区发布写作建议</strong>：围绕“背景—过程—结论”三段结构给出示例，鼓励更多成员把可复用的经验完整写下来。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-15">2026年10月15日</time>
+          <p><strong>社区规范更新说明</strong>：明确引用、转载与商业信息的边界，并补充了申诉通道的流程说明，保障海角社成员的合理发言权益。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 成员讨论 -->
+  <section id="talk" class="alt-bg" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community Talk</span>
+        <h2 id="talkTitle">成员在说什么</h2>
+        <p>真实成员对 haijiao海角社社区的使用感受与建议，持续更新。如果你有想法，也欢迎在加入后通过社区反馈入口告诉我们。</p>
+      </div>
+      <div class="comments" id="commentList">
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div>
+              <strong>林间小径</strong>
+              <time datetime="2026-11-29">11月29日</time>
+            </div>
+          </div>
+          <p>注册后先看新人引导区是很有必要的。我第一次发帖时照着清单检查了一遍，回复速度比我想象的快很多，海角社社区的氛围确实比较平和。</p>
+          <div class="reply">作者回复：谢谢反馈，我们正在把清单做成可勾选的版本，方便每次发帖前对照。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div>
+              <strong>周屿</strong>
+              <time datetime="2026-11-27">11月27日</time>
+            </div>
+          </div>
+          <p>最喜欢城市漫步板块。以前出门只是走路，现在会刻意留意街角的变化，然后把路线写下来。海角社交流让我重新注意到身边的细节。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div>
+              <strong>陈旧的胶片</strong>
+              <time datetime="2026-11-24">11月24日</time>
+            </div>
+          </div>
+          <p>影像角落的评论很克制，不会一上来就评判技术，而是先问拍摄时发生了什么。这种讨论方式在海角社区里比较少见，我个人很珍惜。</p>
+        </article>
+        <article class="comment extra" hidden>
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">许</span>
+            <div>
+              <strong>许可乐</strong>
+              <time datetime="2026-11-20">11月20日</time>
+            </div>
+          </div>
+          <p>经验长文区的四段式模板帮了大忙。我按照背景、选择、结果、代价写了一次项目复盘，收到了三条很有价值的补充建议，比单独请教朋友效率高。</p>
+        </article>
+        <article class="comment extra" hidden>
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">何</span>
+            <div>
+              <strong>何一舟</strong>
+              <time datetime="2026-11-18">11月18日</time>
+            </div>
+          </div>
+          <p>建议海角社社区后续增加按时间范围的筛选。有时想找半年前的旧帖，目前还是靠关键词慢慢翻，整体体验已经不错了。</p>
+        </article>
+      </div>
+      <button class="btn btn-ghost act load-more" id="loadMore" style="margin-top:1.2rem">展开更多讨论 ↓</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">海角社社区常见问题</h2>
+        <p>关于海角社区注册、账号安全与内容发布的高频疑问，集中解答如下。点击问题即可展开查看完整说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认自己访问的是海角社区官网入口？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">请核对页面顶部的品牌标识与页脚的官方说明信息，并优先通过已收藏的正规地址访问。任何要求提供支付密码、短信验证码或引导下载未知安装包的页面都不属于海角社社区官方入口，遇到时请立即停止操作。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角社区注册需要准备什么材料？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">只需常用邮箱或手机号即可完成注册。建议设置与其他平台不同的独立密码，并认真选择兴趣标签。注册完成后，系统会引导你进入新人引导区，阅读发帖格式说明后再进行首次发言。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在海角社社区发帖有哪些内容要求？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">内容应与所选板块主题相关，尽量补充背景信息与具体细节，避免无意义水帖、重复搬运与情绪化攻击。引用他人内容需注明来源，涉及商业推广的信息应通过专门的渠道提交，不要直接混入普通讨论帖。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">帖子被折叠或删除后可以申诉吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。社区提供申诉通道，成员可在通知中心提交申诉并补充说明。审核团队会在规定时间内复核，如属于误判会恢复展示并同步给当事人。海角社区希望规则执行既保持一致性，也留有纠错空间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与海角社的精选与专题？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">持续在单一板块贡献完整、可复用的内容，更容易被板块成员推荐进入精选。专题通常围绕季节、城市或特定方法展开，社区会提前发布征集说明，成员按说明投稿即可参与。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">忘记密码或需要修改绑定信息怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可在登录页通过“找回密码”流程，使用注册邮箱或手机号完成验证后重置。修改绑定信息需先通过当前验证方式确认身份，随后按提示完成变更。若验证方式已失效，请通过页脚反馈入口说明情况。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" class="alt-bg" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="join-panel">
+        <div>
+          <h2 id="joinTitle">加入 haijiao海角社社区</h2>
+          <p>留下常用邮箱，我们将发送海角社区注册指引、板块地图与新人清单。加入后你会收到每周精选内容的摘要，随时可以退订。我们尊重每位成员的注意力，不做频繁打扰。</p>
+          <p style="font-size:.86rem;color:#A8D3D6">已有 18.6 万名成员在这里交流 · 平均每日新增 1,200 条讨论</p>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <label for="email">常用邮箱</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required autocomplete="email">
+          <label for="interest">最感兴趣的板块</label>
+          <input id="interest" name="interest" type="text" placeholder="例如：城市漫步" autocomplete="off">
+          <button class="btn btn-primary" type="submit">获取海角社区注册指引</button>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>haijiao海角社社区</h4>
+        <p>一个以真实表达与内容沉淀为核心的中文交流社区。围绕海角社区官网入口、海角社区注册与热门板块，为成员提供清晰、友善、可持续的讨论环境。</p>
+      </div>
+      <div>
+        <h4>社区导航</h4>
+        <ul>
+          <li><a href="#about">社区概览</a></li>
+          <li><a href="#boards">热门板块</a></li>
+          <li><a href="#feed">精选内容</a></li>
+          <li><a href="#guide">加入指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门话题</h4>
+        <ul>
+          <li><a href="#boards">生活现场</a></li>
+          <li><a href="#boards">城市漫步</a></li>
+          <li><a href="#boards">经验长文区</a></li>
+          <li><a href="#boards">互助问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#join">加入我们</a></li>
+          <li><a href="#talk">成员讨论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 haijiao海角社社区 · 保留所有权利</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.haijiaoshe.example/#website",
+      "url":"https://www.haijiaoshe.example/",
+      "name":"haijiao海角社社区",
+      "description":"haijiao海角社社区官方站点，汇集海角社区注册指南、热门板块导航、成员讨论与社区动态。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.haijiaoshe.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.haijiaoshe.example/#org",
+      "name":"haijiao海角社社区",
+      "url":"https://www.haijiaoshe.example/",
+      "description":"中文交流社区，围绕海角社区官网入口、注册指引与话题板块为成员提供交流空间。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"如何确认自己访问的是海角社区官网入口？",
+          "acceptedAnswer":{"@type":"Answer","text":"请核对页面顶部的品牌标识与页脚的官方说明信息，并优先通过已收藏的正规地址访问。"}
+        },
+        {
+          "@type":"Question",
+          "name":"海角社区注册需要准备什么材料？",
+          "acceptedAnswer":{"@type":"Answer","text":"只需常用邮箱或手机号即可完成注册，建议设置独立密码并认真选择兴趣标签。"}
+        },
+        {
+          "@type":"Question",
+          "name":"在海角社社区发帖有哪些内容要求？",
+          "acceptedAnswer":{"@type":"Answer","text":"内容应与板块主题相关，补充背景与具体细节，避免水帖、重复搬运与情绪化攻击，引用需注明来源。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id && !a.classList.contains('nav-cta'));
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 板块标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#boardGrid .card'));
+  var searchInput = document.getElementById('boardSearch');
+  var emptyNote = document.getElementById('boardEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.keyword || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q) toast('已按“' + q + '”筛选板块');
+    else toast('已显示全部板块');
+  });
+
+  /* 点赞 / 收藏 / 复制 / 分享 */
+  document.getElementById('articleList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var article = btn.closest('.article');
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = on ? base : base + 1;
+      numEl.textContent = next;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      toast(on ? '已取消点赞' : '感谢你的点赞');
+    } else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    } else if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + '#' + (article ? article.dataset.id : 'top');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    } else if(btn.classList.contains('share')){
+      var title = article ? article.querySelector('h3').textContent : 'haijiao海角社社区';
+      if(navigator.share){
+        navigator.share({title:title, url:location.href}).then(function(){ toast('分享已发起'); }, function(){ toast('已取消分享'); });
+      } else {
+        toast('可通过地址栏链接分享给好友：' + title);
+      }
+    }
+  });
+
+  /* 展开更多评论 */
+  var loadMore = document.getElementById('loadMore');
+  loadMore.addEventListener('click', function(){
+    var extras = Array.prototype.slice.call(document.querySelectorAll('.comment.extra'));
+    var allShown = extras.every(function(c){ return !c.hidden; });
+    extras.forEach(function(c){ c.hidden = allShown; });
+    loadMore.textContent = allShown ? '展开更多讨论 ↓' : '收起讨论 ↑';
+    if(!allShown) toast('已展开更多成员讨论');
+  });
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 加入表单 */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#FFD9CB';
+      return;
+    }
+    var interest = document.getElementById('interest').value.trim();
+    formMsg.style.color = '#FFE7A8';
+    formMsg.textContent = '提交成功！注册指引与' + (interest ? '“' + interest + '”板块' : '板块') + '地图将发送至 ' + email;
+    toast('已提交，请查收邮箱指引');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
